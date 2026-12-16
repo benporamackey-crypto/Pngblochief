@@ -1,39 +1,70 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PNG BLO CHIEFS - News, Car Rentals, Hotels & Lodges</title>
+<title>PNG BLO CHIEFS | PNG News, Car Rentals, Hotels & Lodges</title>
+<meta name="description" content="PNG BLO CHIEFS - PNG Rugby League News, Car Rentals, Hotels & Lodges. Book via WhatsApp +675 8310 5026">
 <style>
-body{font-family:Arial;margin:0;background:#f4f4f4}
-header{background:#cc0000;color:white;text-align:center;padding:25px 10px}
-header h1{margin:0;font-size:32px}
-nav{background:#111;text-align:center;padding:12px}
-nav a{color:white;text-decoration:none;margin:0 8px;font-weight:bold;font-size:14px}
-.hero{background:white;text-align:center;padding:25px 15px}
-.btn{display:inline-block;padding:12px 18px;color:white;text-decoration:none;border-radius:6px;font-weight:bold;margin:5px}
-.red{background:#cc0000}.green{background:#25D366}.blue{background:#1877F2}.black{background:#000}
-.card{background:white;margin:15px;padding:15px;border-radius:8px}
-.card h2{color:#cc0000;margin-top:0}
-.ad{display:flex;gap:10px;background:#fff9f9;border:1px solid #ffcccc;padding:10px;border-radius:8px;margin-bottom:12px}
-.ad img{width:110px;height:90px;object-fit:cover;border-radius:6px}
-.ad b{font-size:16px}
-.price{color:#cc0000;font-weight:bold}
-input,textarea{width:100%;padding:10px;margin:6px 0;border:1px solid #ccc;border-radius:5px;box-sizing:border-box}
-.social{text-align:center;padding:15px}
-footer{background:#111;color:white;text-align:center;padding:15px}
+*{box-sizing:border-box}
+body{font-family:system-ui,Arial,sans-serif;margin:0;background:#f6f7f9;color:#1a1a1a;line-height:1.5}
+a{color:#cc0000}
+.topbar{background:#111;color:#fff;text-align:center;padding:8px;font-size:13px}
+.topbar b{color:#ffcc00}
+header{background:linear-gradient(135deg,#a80000,#cc0000);color:#fff;text-align:center;padding:32px 16px 26px}
+header h1{margin:0;font-size:38px;letter-spacing:1px;line-height:1}
+header .sub{opacity:.95;margin:10px 0 4px}
+header .by{background:rgba(255,255,255,.18);display:inline-block;padding:6px 14px;border-radius:20px;font-size:13px;margin-top:10px}
+nav{position:sticky;top:0;z-index:10;background:#111;display:flex;flex-wrap:wrap;justify-content:center;gap:4px;padding:10px}
+nav a{color:#fff;text-decoration:none;padding:8px 12px;border-radius:20px;font-size:14px;font-weight:700}
+nav a.active,nav a:hover{background:#cc0000}
+.wrap{max-width:760px;margin:0 auto;padding:0 14px 20px}
+.hero{background:#fff;margin:16px 0;border-radius:14px;padding:24px 18px;text-align:center;box-shadow:0 4px 16px rgba(0,0,0,.07)}
+.hero h2{margin:0 0 8px;font-size:26px}
+.hero p{margin:0 0 16px;color:#555}
+.badges{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:14px 0 0}
+.badge{background:#fff3f3;border:1px solid #ffd6d6;padding:6px 10px;border-radius:20px;font-size:12px;font-weight:700}
+.btn{display:inline-block;padding:13px 20px;border-radius:10px;text-decoration:none;font-weight:800;font-size:15px;margin:4px}
+.btn-green{background:#1faa53;color:#fff}.btn-blue{background:#1877F2;color:#fff}.btn-dark{background:#111;color:#fff}.btn-red{background:#cc0000;color:#fff}
+.btn-block{width:100%;text-align:center}
+.card{background:#fff;margin:16px 0;padding:18px;border-radius:14px;box-shadow:0 4px 16px rgba(0,0,0,.07)}
+.card h2{margin:0 0 10px;color:#cc0000;font-size:22px}
+.tag{display:inline-block;background:#111;color:#fff;font-size:11px;padding:4px 8px;border-radius:20px;margin-bottom:8px}
+.news-item{border-left:4px solid #cc0000;padding-left:12px;margin:14px 0}
+.news-item b{font-size:17px}
+.listing{border:1px solid #eee;border-radius:12px;overflow:hidden;margin:14px 0;background:#fff}
+.listing img{width:100%;height:180px;object-fit:cover;display:block}
+.listing-body{padding:14px}
+.listing-body h3{margin:0 0 4px;font-size:19px}
+.meta{font-size:13px;color:#666;margin:4px 0}
+.price{font-size:20px;font-weight:900;color:#cc0000;margin:6px 0}
+.price small{font-size:13px;color:#666;font-weight:600}
+.features{font-size:13px;color:#444;margin:6px 0}
+input,textarea,select{width:100%;padding:13px;border:1px solid #ddd;border-radius:10px;margin:6px 0;font-size:15px;font-family:inherit}
+label{font-size:13px;font-weight:700}
+.advertise{background:linear-gradient(135deg,#111,#333);color:#fff;border-radius:14px;padding:20px;text-align:center;margin:16px 0}
+.advertise h3{margin:0 0 6px}
+.comment{background:#f9f9f9;border-radius:10px;padding:12px;margin:10px 0;font-size:14px}
+.stars{color:#f5a623}
+.contact-box{text-align:center}
+.contact-box .phone{font-size:24px;font-weight:900;margin:8px 0}
+footer{background:#111;color:#bbb;text-align:center;padding:22px 14px;font-size:13px}
+footer b{color:#fff}
 </style>
 </head>
 <body>
 
+<div class="topbar">📍 Port Moresby • Lae • Mt Hagen &nbsp;|&nbsp; <b>Trusted PNG Marketplace</b></div>
+
 <header>
 <h1>PNG BLO CHIEFS</h1>
-<p>PNG Rugby League News, Fans & Community</p>
-<p>Car Rentals | Hotels & Lodges | Tours</p>
-<p>By Benedict Pora Mackey</p>
+<p class="sub">PNG Rugby League News, Fans & Community</p>
+<p class="sub"><b>Car Rentals &nbsp;|&nbsp; Hotels & Lodges &nbsp;|&nbsp; Tours</b></p>
+<div class="by">By Benedict Pora Mackey — Owner & Founder</div>
 </header>
 
 <nav>
-<a href="#">Home</a>
+<a href="#" class="active">Home</a>
 <a href="#news">News</a>
 <a href="#cars">Car Rentals</a>
 <a href="#hotels">Hotels</a>
@@ -41,84 +72,157 @@ footer{background:#111;color:white;text-align:center;padding:15px}
 <a href="#contact">Contact</a>
 </nav>
 
+<div class="wrap">
+
 <div class="hero">
-<h2>Welcome to PNG BLO CHIEFS</h2>
-<p>News, Fans, Car Rentals, Hotels & Lodges — All in One Place!</p>
-<a class="btn green" href="https://wa.me/67583105026?text=Hi%20Benedict!%20I%20found%20you%20on%20PNG%20BLO%20CHIEFS">WhatsApp Benedict</a>
-<a class="btn blue" href="https://facebook.com">Facebook</a>
-<a class="btn black" href="https://youtube.com">YouTube</a>
+<div class="badges"><span class="badge">⭐ 4.8 Rated by Fans</span><span class="badge">✅ Fast WhatsApp Booking</span><span class="badge">🇵🇬 100% PNG Owned</span></div>
+<h2>One Place For PNG — News, Cars & Stays</h2>
+<p>Read the latest Kumuls & Digicel Cup news, then book your car or room in minutes. No app needed — just WhatsApp.</p>
+<a class="btn btn-green" href="https://wa.me/67583105026?text=Hi%20Benedict!%20I%20found%20you%20on%20PNG%20BLO%20CHIEFS">💬 WhatsApp Benedict</a>
+<a class="btn btn-blue" href="https://facebook.com">Facebook</a>
+<a class="btn btn-dark" href="https://youtube.com">YouTube</a>
+<p style="font-size:13px;color:#777;margin-top:10px">📞 Call / WhatsApp: <b>+675 8310 5026</b> — Replies within minutes</p>
 </div>
 
 <div class="card" id="news">
-<h2>Latest News</h2>
-<p><b>Kumuls Ready For Big Season</b><br>PNG is ready! Kumuls training hard. Stay tuned for team lists and scores.</p>
-<p><b>Digicel Cup Updates</b><br>Results, ladder and highlights coming soon.</p>
+<span class="tag">📰 LATEST NEWS</span>
+<h2>PNG Rugby League News</h2>
+<div class="news-item">
+<b>Kumuls Ready For Big Season</b><br>
+PNG is ready! The Kumuls are training hard for the next big games. Stay tuned for team lists, scores and player news.
+</div>
+<div class="news-item">
+<b>Digicel Cup Updates</b><br>
+Results, ladder and highlights from around PNG — Lae, POM, Rabaul, Hagen and more. Coming soon.
+</div>
+<div class="news-item">
+<b>Fan Story: Why PNG Loves League</b><br>
+Rugby League is more than a game in PNG — it's family, pride and community. Share your story below!
+</div>
 </div>
 
 <div class="card" id="cars">
-<h2>🚗 Car Rentals - Advertise Here!</h2>
-<p>Need a car in Port Moresby, Lae or Mt Hagen? Book now!</p>
+<span class="tag">🚗 CAR RENTALS</span>
+<h2>Rent A Car — Book On WhatsApp</h2>
+<p style="margin-top:0;color:#555">Clean, reliable 4x4s and Hiluxes for town, Highlands highway or game day. Driver available on request.</p>
 
-<div class="ad">
-<img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=400">
-<div><b>POM City Car Hire</b><br>Toyota Land Cruiser - 4x4<br><span class="price">K500 / Day</span><br><a href="https://wa.me/67583105026?text=I%20want%20to%20rent%20a%20car">Book on WhatsApp</a></div>
+<div class="listing">
+<img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800" alt="Land Cruiser">
+<div class="listing-body">
+<h3>POM City Car Hire — Land Cruiser 4x4</h3>
+<div class="meta">📍 Port Moresby • ⭐ 4.9 • ✅ Available Today</div>
+<div class="features">✔ 7 Seats &nbsp; ✔ Aircon &nbsp; ✔ Full Tank Option &nbsp; ✔ Airport Pickup</div>
+<div class="price">K500 <small>/ Day</small></div>
+<a class="btn btn-green btn-block" href="https://wa.me/67583105026?text=Hi%20Benedict!%20I%20want%20to%20rent%20the%20Land%20Cruiser%20K500/day">Book This Car on WhatsApp</a>
+</div>
 </div>
 
-<div class="ad">
-<img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=400">
-<div><b>Lae Reliable Rentals</b><br>Toyota Hilux - Double Cab<br><span class="price">K450 / Day</span><br><a href="https://wa.me/67583105026?text=I%20want%20to%20rent%20a%20car">Book on WhatsApp</a></div>
+<div class="listing">
+<img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=800" alt="Hilux">
+<div class="listing-body">
+<h3>Lae Reliable Rentals — Toyota Hilux Double Cab</h3>
+<div class="meta">📍 Lae • ⭐ 4.8 • ✅ Available Today</div>
+<div class="features">✔ 5 Seats &nbsp; ✔ 4x4 &nbsp; ✔ Good for Highlands Highway</div>
+<div class="price">K450 <small>/ Day</small></div>
+<a class="btn btn-green btn-block" href="https://wa.me/67583105026?text=Hi%20Benedict!%20I%20want%20to%20rent%20the%20Hilux%20K450/day">Book This Car on WhatsApp</a>
 </div>
-<p><i>Want YOUR car rental business here? WhatsApp Benedict: +675 8310 5026</i></p>
+</div>
 </div>
 
 <div class="card" id="hotels">
-<h2>🏨 Hotels & Lodges - Rooms</h2>
-<p>Stay in comfort anywhere in PNG!</p>
+<span class="tag">🏨 HOTELS & LODGES</span>
+<h2>Rooms & Stays Across PNG</h2>
+<p style="margin-top:0;color:#555">Comfortable, safe and affordable stays. Book direct — no hidden fees.</p>
 
-<div class="ad">
-<img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=400">
-<div><b>Chiefs Lodge - Port Moresby</b><br>Deluxe Room - 2 Beds, AC, WiFi, Breakfast<br><span class="price">K350 / Night</span><br><a href="https://wa.me/67583105026?text=I%20want%20to%20book%20a%20room">Book Room</a></div>
+<div class="listing">
+<img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800" alt="Chiefs Lodge">
+<div class="listing-body">
+<h3>Chiefs Lodge — Port Moresby</h3>
+<div class="meta">📍 POM • ⭐ 4.8 • 🛏️ Deluxe Room</div>
+<div class="features">✔ 2 Beds &nbsp; ✔ AC & WiFi &nbsp; ✔ Breakfast Included &nbsp; ✔ Secure Parking</div>
+<div class="price">K350 <small>/ Night</small></div>
+<a class="btn btn-green btn-block" href="https://wa.me/67583105026?text=Hi%20Benedict!%20I%20want%20to%20book%20Chiefs%20Lodge%20Deluxe%20Room%20K350/night">Book This Room</a>
+</div>
 </div>
 
-<div class="ad">
-<img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?w=400">
-<div><b>Highlands View Lodge - Mt Hagen</b><br>Standard Room - 1 Bed, Hot Water, Mountain View<br><span class="price">K250 / Night</span><br><a href="https://wa.me/67583105026?text=I%20want%20to%20book%20a%20room">Book Room</a></div>
+<div class="listing">
+<img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800" alt="Highlands Lodge">
+<div class="listing-body">
+<h3>Highlands View Lodge — Mt Hagen</h3>
+<div class="meta">📍 Mt Hagen • ⭐ 4.7 • 🛏️ Standard Room</div>
+<div class="features">✔ 1 Bed &nbsp; ✔ Hot Water &nbsp; ✔ Mountain View &nbsp; ✔ Quiet & Safe</div>
+<div class="price">K250 <small>/ Night</small></div>
+<a class="btn btn-green btn-block" href="https://wa.me/67583105026?text=Hi%20Benedict!%20I%20want%20to%20book%20Highlands%20View%20Lodge%20K250/night">Book This Room</a>
+</div>
 </div>
 
-<div class="ad">
-<img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=400">
-<div><b>Lae Beach Hotel</b><br>Family Room - 3 Beds, Pool, Restaurant<br><span class="price">K400 / Night</span><br><a href="https://wa.me/67583105026?text=I%20want%20to%20book%20a%20room">Book Room</a></div>
+<div class="listing">
+<img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800" alt="Lae Beach Hotel">
+<div class="listing-body">
+<h3>Lae Beach Hotel — Family Room</h3>
+<div class="meta">📍 Lae • ⭐ 4.9 • 🛏️ Family Room</div>
+<div class="features">✔ 3 Beds &nbsp; ✔ Pool &nbsp; ✔ Restaurant &nbsp; ✔ Family Friendly</div>
+<div class="price">K400 <small>/ Night</small></div>
+<a class="btn btn-green btn-block" href="https://wa.me/67583105026?text=Hi%20Benedict!%20I%20want%20to%20book%20Lae%20Beach%20Hotel%20Family%20Room%20K400/night">Book This Room</a>
 </div>
-<p><i>Own a Lodge/Hotel? Advertise your rooms here!</i></p>
+</div>
+</div>
+
+<div class="advertise">
+<h3>📢 Own a Business? Advertise Here!</h3>
+<p style="margin:6px 0 14px;opacity:.9">Car Rental? Lodge? Hotel? Tour? Get your business in front of thousands of PNG fans.</p>
+<a class="btn btn-green" href="https://wa.me/67583105026?text=Hi%20Benedict!%20I%20want%20to%20advertise%20my%20business%20on%20PNG%20BLO%20CHIEFS">Advertise With Us — WhatsApp Benedict</a>
+<p style="font-size:12px;opacity:.7;margin:10px 0 0">Affordable weekly & monthly packages available</p>
 </div>
 
 <div class="card" id="comments">
-<h2>💬 Fan Comments</h2>
-<p>Chiefs fans, drop your comment! It will go to Benedict on WhatsApp.</p>
-<input id="fanName" placeholder="Your Name - e.g. Ben from POM">
-<textarea id="fanMsg" placeholder="Your comment - e.g. Go Kumuls!"></textarea>
-<button class="btn green" onclick="sendComment()">Send Comment on WhatsApp</button>
-<p><b>Top Fan Comments:</b><br>⭐ "Go Kumuls! PNG Blo Chiefs!" - Mary, Lae<br>⭐ "Best site for PNG Rugby!" - John, POM</p>
+<span class="tag">💬 FAN ZONE</span>
+<h2>Fan Comments</h2>
+<p style="margin-top:0">Chiefs fans — tell us your team, your town, and who will win!</p>
+<label>Your Name</label>
+<input id="fanName" placeholder="e.g. Ben from POM">
+<label>Where Are You From?</label>
+<input id="fanTown" placeholder="e.g. Lae, POM, Hagen">
+<label>Your Comment</label>
+<textarea id="fanMsg" rows="3" placeholder="e.g. Go Kumuls! PNG Blo Chiefs!"></textarea>
+<button class="btn btn-green btn-block" onclick="sendComment()">Send Comment on WhatsApp →</button>
+<p style="font-size:13px;color:#777">Your comment goes straight to Benedict on WhatsApp. Best comments get featured here!</p>
+
+<div class="comment"><span class="stars">⭐⭐⭐⭐⭐</span><br><b>"Go Kumuls! PNG Blo Chiefs!"</b><br>— Mary, Lae</div>
+<div class="comment"><span class="stars">⭐⭐⭐⭐⭐</span><br><b>"Best site for PNG Rugby! Easy to book car and room."</b><br>— John, Port Moresby</div>
+<div class="comment"><span class="stars">⭐⭐⭐⭐⭐</span><br><b>"I booked my room in 2 minutes on WhatsApp. Thank you Benedict!"</b><br>— Ruth, Mt Hagen</div>
 </div>
 
 <div class="card" id="contact">
-<h2>Contact Benedict Pora Mackey</h2>
-<p style="text-align:center"><b>Owner - PNG BLO CHIEFS</b><br><br>
-📞 Phone / WhatsApp: <b>+675 8310 5026</b><br><br>
-<a class="btn green" href="https://wa.me/67583105026?text=Hi%20Benedict!">Chat on WhatsApp</a><br>
-<a class="btn blue" href="https://facebook.com">Facebook Page</a><br>
-<a class="btn black" href="https://youtube.com">YouTube Channel</a><br><br>
-To advertise your business: WhatsApp Benedict on <b>+675 8310 5026</b></p>
+<div class="contact-box">
+<span class="tag">📞 CONTACT</span>
+<h2 style="margin:8px 0 0">Contact Benedict Pora Mackey</h2>
+<p style="margin:4px 0">Owner & Founder — PNG BLO CHIEFS</p>
+<div class="phone">+675 8310 5026</div>
+<p style="color:#555">Phone & WhatsApp — Available 7am to 9pm, 7 Days</p>
+<a class="btn btn-green" href="https://wa.me/67583105026?text=Hi%20Benedict!">💬 Chat on WhatsApp</a>
+<a class="btn btn-blue" href="https://facebook.com">Facebook Page</a>
+<a class="btn btn-dark" href="https://youtube.com">YouTube Channel</a>
+<p style="font-size:14px;margin-top:14px"><b>For Bookings & Advertising:</b><br>WhatsApp Benedict on <b>+675 8310 5026</b></p>
+</div>
 </div>
 
-<footer><p>© 2026 PNG BLO CHIEFS<br>By Benedict Pora Mackey | +675 8310 5026</p></footer>
+</div>
+
+<footer>
+<b>PNG BLO CHIEFS</b><br>
+PNG Rugby League News • Car Rentals • Hotels & Lodges<br><br>
+By Benedict Pora Mackey | +675 8310 5026<br>
+© 2026 PNG BLO CHIEFS. All Rights Reserved.
+</footer>
 
 <script>
 function sendComment(){
 var n=document.getElementById('fanName').value;
+var t=document.getElementById('fanTown').value;
 var m=document.getElementById('fanMsg').value;
 if(!n||!m){alert('Please type your name and comment first');return;}
-var text="Hi Benedict! I am "+n+". My comment: "+m;
+var text="Hi Benedict! I am "+n+" from "+(t||"PNG")+". My comment: "+m;
 window.open("https://wa.me/67583105026?text="+encodeURIComponent(text));
 }
 </script>
